@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inversiones Moran</title>
+</head>
+<body>
+  <h1>Bienvenido a la página de préstamos</h1>
+  <p>Próximamente podrás ingresar usuarios, prestadores y gestionar préstamos.</p>
+</body>
+</html>
